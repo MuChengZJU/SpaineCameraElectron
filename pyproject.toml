@@ -1,0 +1,10 @@
+[project]
+name = "spaine-camera-electron"
+version = "0.1.0"
+description = "Camera backend for SpAine Camera Electron app"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "opencv-python>=4.8",
+    "numpy>=1.24"
+]
